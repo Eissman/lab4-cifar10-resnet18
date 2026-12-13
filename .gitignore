@@ -1,0 +1,48 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Dataset
+/data/
+
+# Model weights
+/models/
+*.pth
+*.pt
+*.ckpt
+
+# TensorBoard logs
+/logs/
+runs/
+events.out.tfevents.*
+
+# Backup files
+/backup/
+*.bak
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment variables
+.env
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
